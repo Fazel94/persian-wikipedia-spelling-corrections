@@ -283,8 +283,10 @@ on 2026-11-25 with the six labels above, 50 edits per request, from a window of 
 on each side of the changed word; the prompt is `annotation/llm_guideline_v3.txt` in the code
 repository. On the 143 test edits (an earlier run of the same prompt), Sonnet's `spelling` had
 a precision of 87% (75% to 93%) and a recall of 72% (60% to 81%), and it agreed with the human
-annotator at Cohen's κ = 0.60 over the six labels. Two runs of the same prompt gave the same
-label for 89% of edits.
+annotator at Cohen's κ = 0.60 over the six labels. A second run over all 76,759 edits
+(2026-12-01, same prompt, edits shuffled into different batches) gave the same label for 84% of
+edits (κ = 0.81) and the same spelling-or-not verdict for 93% (κ = 0.83); its labels are in
+`annotation/context_sonnet_labels.tsv` (`sonnet_v3_run2`) in the code repository.
 
 | over all 76,759 scored edits | edits |
 |---|---:|
